@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Chercheur de Recettes</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+  <nav class="navbar">
+    <h1 class="logo">🍽 MealFinder</h1>
+    <ul class="nav-links">
+      <li><a href="index.html">Accueil</a></li>
+      <li><a href="#">Recettes</a></li>
+      <li><a href="#">À propos</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+  <div class="container">
+
+    <h1>Chercheur de Recettes</h1>
+    
+    <div class="search-container">
+      <input type="text" id="searchInput" placeholder="Entrez un ingrédient">
+      <button id="searchBtn">Rechercher</button>
+    </div>
+
+
+    <section id="welcome">
+    <h2>Découvrez de délicieuses recettes du monde entier 🍜</h2>
+    <p>Entrez un ingrédient ci-dessus et trouve ta recette a préparer 👨‍🍳🍽</p>
+     </section>
+
+    <section id="categories">
+      <h2>Catégories de Recettes 🍲</h2>
+        <div class="categories-container" id="categoriesContainer">
+          </div>
+            </section>
+    
+    <div id="results"></div>
+  
+    <div id="recipeDetails" class="hidden"></div>
+
+    
+  
+    
+
+     
+              </div>
+
+  <script src="script.js"></script>
+
+
+  <footer>
+    <p>Vous pouvez egalement retrouver toute les recettes chez : <a href="https://www.themealdb.com/" target="_blank">TheMealDB API</a></p>
+  </footer>
+
+  
+</body>
+</html>
